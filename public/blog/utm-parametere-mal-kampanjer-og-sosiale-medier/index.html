@@ -37,7 +37,7 @@
 <p>UTM-parametere er små tekstverdier som legges etter en URL. De forteller analyseverktøyet hvordan en kampanjelenke er merket. De vanligste feltene er:</p>
 <ul>
 <li><strong>utm_source:</strong> hvor trafikken kommer fra, for eksempel instagram, facebook eller linkedin.</li>
-<li><strong>utm_medium:</strong> hvilken type kanal det er, for eksempel organic_social, paid_social eller email.</li>
+<li><strong>utm_medium:</strong> hvilken type kanal det er, for eksempel social, paid_social eller email.</li>
 <li><strong>utm_campaign:</strong> navnet på kampanjen, for eksempel vintertilbud eller fagguide_desember.</li>
 <li><strong>utm_content:</strong> skiller mellom ulike lenker eller varianter, for eksempel bio, story eller video_a.</li>
 <li><strong>utm_term:</strong> brukes i enkelte oppsett til å identifisere søkeord eller betalte søketermer.</li>
@@ -46,7 +46,7 @@
 
 <h2>Eksempel: merk en lenke fra Instagram</h2>
 <p>La oss si at du deler en guide på Instagram og vil se om innlegget sender besøk til nettsiden. Start med den vanlige landingssiden, og legg til kampanjefeltene:</p>
-<p><code>https://eksempel.no/tjenester/?utm_source=instagram&amp;utm_medium=organic_social&amp;utm_campaign=fagguide_desember&amp;utm_content=story</code></p>
+<p><code>https://eksempel.no/tjenester/?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=fagguide_desember&amp;utm_content=story</code></p>
 <p>Bytt ut domenet og verdiene med dine egne. Bruk samme kampanjenavn på lenker som tilhører samme aktivitet, og endre <code>utm_content</code> når du vil skille mellom formater eller plasseringer.</p>
 <p>Dette er kun en illustrasjon av navngiving – ikke en faktisk kampanje eller et resultat. UTM-verdiene beskriver lenken du publiserer; de forteller ikke i seg selv om besøket førte til et salg.</p>
 
@@ -54,14 +54,14 @@
 <p>Den vanligste feilen er ikke teknisk. Det er at alle skriver verdiene forskjellig. «Instagram», «instagram» og «ig» kan bli separate verdier i rapportene. Bestem derfor en enkel standard og dokumenter den på ett sted.</p>
 <table><thead><tr><th>Felt</th><th>Standard</th><th>Eksempel</th></tr></thead><tbody>
 <tr><td>Kilde</td><td>plattformnavn med små bokstaver</td><td>instagram</td></tr>
-<tr><td>Medium</td><td>fast kanaltype</td><td>organic_social</td></tr>
+<tr><td>Medium</td><td>fast kanaltype</td><td>social</td></tr>
 <tr><td>Kampanje</td><td>kort, beskrivende navn</td><td>fagguide_desember</td></tr>
 <tr><td>Innhold</td><td>format eller plassering</td><td>story</td></tr>
 </tbody></table>
 <p>Unngå mellomrom, store og små bokstaver om hverandre og nye forkortelser fra uke til uke. Ikke legg inn navn, e-postadresser, telefonnumre eller andre personopplysninger i UTM-feltene. De kan bli synlige i nettadresser og rapporter.</p>
 
 <h2>Bruk ulike medium for organisk og betalt aktivitet</h2>
-<p>Hvis du både publiserer vanlige innlegg og kjøper annonser, bør de merkes forskjellig. En enkel standard kan være <code>organic_social</code> for organiske innlegg og <code>paid_social</code> for betalte kampanjer. Kilden viser plattformen, mens medium viser markedsføringskanalen.</p>
+<p>Hvis du både publiserer vanlige innlegg og kjøper annonser, bør de merkes forskjellig. En enkel standard kan være <code>social</code> for organiske innlegg og <code>paid_social</code> for betalte kampanjer. Kilden viser plattformen, mens medium viser markedsføringskanalen.</p>
 <p>Ikke bland kampanjenavn med kanalnavn. Hvis du for eksempel kjører samme kampanje på flere plattformer, behold kampanjenavnet og endre kilden. Da kan du sammenligne kanalene uten å splitte kampanjen i unødvendig mange navn.</p>
 
 <h2>Slik oppretter du en sporbar lenke</h2>
